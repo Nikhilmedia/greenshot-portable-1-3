@@ -62,3 +62,4 @@ Set the output folder to the USB drive on day one and leave it there. People los
 Greenshot is an open source project maintained by its community of contributors. Greenshot Portable 1 3 refers to the portable build of the same software. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:6f7d47ed68 -->
+
